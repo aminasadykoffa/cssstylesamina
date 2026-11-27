@@ -1,0 +1,123 @@
+/* ДЗ: позиционирование и flex. Готовые стили — сверху, ваши — внизу, под чертой. */
+
+body {
+  margin: 0;
+  padding: 40px;
+  font-family: Arial, sans-serif;
+  height: 2000px; /* длинная страница, чтобы было что прокручивать */
+}
+
+h1 {
+  margin-top: 48px;
+}
+
+/* Задание 1 */
+.box {
+  width: 600px;
+  height: 600px;
+  border: 3px dashed #999999;
+  position: relative;
+}
+
+.square {
+  width: 100px;
+  height: 100px;
+  line-height: 100px; /* буква по центру квадрата */
+  color: #ffffff;
+  font-size: 2.5rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.a {
+  background-color: #3e34d3;
+  position: relative;
+  left: 150px;
+  top: 10px;
+}
+.b {
+  background-color: #ea4c89;
+  position: absolute;
+  right: 0px;
+  bottom: 0px;
+}
+.c {
+  background-color: #e67e22;
+  position: relative;
+}
+.d {
+  background-color: #2a9d8f;
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+}
+
+.badge {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: #0d0c22;
+  line-height: 28px;
+  font-size: 1rem;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+
+/* Задание 2 */
+.row {
+  margin-bottom: 16px;
+  padding: 10px;
+  border: 3px dashed #999999;
+}
+
+.row-1 {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+}
+.row-2 {
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+  align-items: center;
+}
+.item {
+  width: 60px;
+  height: 60px;
+  line-height: 60px; /* цифра по центру квадрата */
+  background-color: #3e34d3;
+  color: #ffffff;
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.tall {
+  height: 100px;
+  background-color: #ea4c89;
+}
+
+.row-3 {
+  height: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.row-3 .item {
+  background-color: #e67e22;
+}
+
+.row-4 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.row-5 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+}
+/* ---------- Пишем сами: сначала задание 1, потом задание 2 ---------- */
